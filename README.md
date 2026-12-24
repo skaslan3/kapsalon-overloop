@@ -2,14 +2,15 @@
 
 Ontwerpvoorstel voor een nieuwe website voor Kapsalon Overloop in Beverwijk. Niet de officiële website.
 
-- `index.html`: de hele website (tekst, opmaak en script). Open het bestand in een browser om hem te bekijken.
+- `index.html`: de hele website met vijf pagina's (Home, Over ons, Diensten, Laserontharing, Contact)
 - `images/`: foto's en logo
-- `fonts/`: lettertype Barlow (Open Font License)
+- `fonts/`: Bodoni Moda en Instrument Sans (Open Font License)
 
-Prijzen, vragen en laserprijzen staan onderaan `index.html` in de lijsten `P`, `Q`, `L1` en `L2`.
+Tarieven, laserprijzen en reviews staan onderaan `index.html` in de lijsten `P`, `L1`, `L2` en `R`.
 
 ## Voor de site online gaat
 
-1. Vraag de kapsalon om toestemming voor de foto's, het logo en de reviews. Die komen van kapsalonoverloop.nl. Vraag voor het krantenartikel ook de krant.
-2. Vervang de voorbeeldfoto's van Unsplash door eigen werk: `knippen`, `baard`, `fade`, `fohn`, `kam` en `gereedschap`. Haal daarna de regel onder de fotogalerij weg.
-3. Haal de gele balk (`class="concept"`) en de regel `<meta name="robots" content="noindex">` weg.
+1. Vraag de kapsalon om toestemming voor foto's, logo, teksten en reviews (van kapsalonoverloop.nl en hun TikTok). Vraag ook toestemming voor herkenbare klanten en het krantenartikel.
+2. Vervang de sfeerbeelden van Unsplash door eigen foto's: `knippen`, `baard`, `contouren` en `fade`.
+3. Vraag of de parfums van Cartel Paris nog verkocht worden. Zo niet, haal `parfum` uit de galerij.
+4. Haal de regel bovenaan (`class="concept"`), de tekst in de footer en `<meta name="robots" content="noindex">` weg.
