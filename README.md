@@ -10,7 +10,7 @@ Tarieven, laserprijzen en reviews staan onderaan `index.html` in de lijsten `P`,
 
 ## Voor de site online gaat
 
-1. Vraag de kapsalon om toestemming voor foto's, logo, teksten en reviews (van kapsalonoverloop.nl en hun TikTok). Vraag ook toestemming voor herkenbare klanten en het krantenartikel.
-2. Vervang de sfeerbeelden van Unsplash door eigen foto's: `knippen`, `baard`, `contouren` en `fade`.
-3. Vraag of de parfums van Cartel Paris nog verkocht worden. Zo niet, haal `parfum` uit de galerij.
-4. Haal de regel bovenaan (`class="concept"`), de tekst in de footer en `<meta name="robots" content="noindex">` weg.
+1. Vraag de kapsalon om toestemming voor foto's, logo, teksten en reviews (van kapsalonoverloop.nl, hun Instagram en hun TikTok). Vraag ook toestemming voor herkenbare klanten en het krantenartikel.
+2. Vervang de stills uit hun TikTok (`baard`, `contouren`, `cut-baard`, `cut-achterkant`, `cut-mullet-achter`) door scherpere foto's als ze die hebben.
+3. Haal de regel bovenaan (`class="concept"`), de tekst in de footer en `<meta name="robots" content="noindex">` weg.
+4. Pas de `og:`-regels bovenin `index.html` aan naar het echte adres. Die bepalen de voorbeeldfoto in WhatsApp.
