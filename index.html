@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kapsalon Overloop | Herenkapper en barbier in Beverwijk</title>
+<meta name="description" content="Herenkapper en barbier in Winkelcentrum Wijkerbaan, Beverwijk. Knippen, baard en contouren voor heren en kinderen. Maandag t/m zaterdag 09:00-18:00, met of zonder afspraak.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#15161a">
+<style>
+@font-face{font-family:'Barlow';font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow';font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow Condensed';font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-700-normal.woff2) format('woff2')}
+
+:root{color-scheme:light;--deep:#15161a;--ink:#17181b;--soft:#55534f;--red:#c8202f;--tint:#f1ebe3;--line:#ddd6cc;--wa:#0f7a41}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Barlow,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;line-height:1.05;margin:0;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(40px,6.4vw,68px)}h2{font-size:clamp(34px,4.4vw,48px)}h3{font-size:25px}
+p{margin:0;max-width:62ch}a{color:inherit}
+:focus-visible{outline:3px solid #f0a92b;outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+section{padding-block:clamp(52px,7vw,92px)}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:10px 22px;border-radius:6px;border:2px solid transparent;font:600 17px/1.2 Barlow,Arial,sans-serif;text-decoration:none;cursor:pointer}
+svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.b svg,.bar svg{width:21px;height:21px;flex:none}
+.red{background:var(--red);color:#fff}.red:hover{background:#a81824}
+.wa{background:var(--wa);color:#fff}.wa:hover{background:#0b6033}
+.out{border-color:currentColor}.out:hover{background:#ffffff22}
+.pole{height:10px;background:repeating-linear-gradient(115deg,var(--red) 0 22px,#fff 22px 44px,#2456a6 44px 66px,#fff 66px 88px)}
+.concept{background:#fff3cf;color:#3d2f00;font-size:14px;text-align:center;padding:6px 16px}.concept p{max-width:none}
+header{position:sticky;top:0;z-index:9;background:#000;color:#fff}
+header .w{display:flex;align-items:center;gap:24px;min-height:68px}
+.logo{display:flex;align-items:center;margin-right:auto}.logo img{height:38px;width:auto;object-fit:contain}
+nav{display:flex;gap:22px}nav a{text-decoration:none;font-weight:600;padding:12px 0}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+#menu{display:none}
+.hero{background:var(--deep);color:#fff;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.hero>div:first-child{padding:clamp(36px,6vw,84px) clamp(20px,4vw,56px) clamp(36px,6vw,84px) max(20px,calc((100vw - 1200px)/2));display:grid;gap:22px;align-content:center}
+.hero p{font-size:19px;max-width:44ch}
+.hero .pic{min-height:min(620px,72vh);position:relative}.hero .pic img{position:absolute;inset:0}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.state{display:inline-flex;align-items:center;gap:9px;font-weight:600}.state i{width:11px;height:11px;border-radius:50%;background:#ff8b8b}.state.on i{background:#55dd90}
+.facts{background:var(--tint);padding:0}.facts .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-block:24px}
+.facts b{display:block;font:700 27px/1.1 "Barlow Condensed",Arial,sans-serif}.facts a{color:var(--deep)}
+.head{display:grid;gap:12px;margin-bottom:32px}.head p{color:var(--soft)}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:stretch}
+.price{list-style:none;margin:0;padding:0}
+.price li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;padding:15px 0;border-bottom:1px solid var(--line)}
+.price b{font:700 24px/1.15 "Barlow Condensed",Arial,sans-serif}.price b+b{color:var(--red);font-size:28px}.price span{color:var(--soft);grid-column:1}
+.stack{display:grid;gap:14px;grid-template-rows:1.2fr 1fr}.stack img,.round{border-radius:8px}.stack img{min-height:220px;height:0;min-height:100%}
+.book{background:var(--deep);color:#fff}.book .head p{color:#dcd8d2}
+form{background:#fff;color:var(--ink);border-radius:10px;padding:clamp(20px,3vw,34px);display:grid;gap:18px}
+label{font-weight:600;display:grid;gap:6px}
+select,input{font:16px Barlow,Arial,sans-serif;min-height:50px;width:100%;padding:8px 12px;border:1px solid #8a94a6;border-radius:6px;background:#fff;color:var(--ink)}
+.r{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+form small,.note{font-size:14px;color:var(--soft)}
+#err{color:#a81824;font-weight:600}#err:empty{display:none}
+.steps{padding:0;margin:26px 0 0;list-style:none;display:grid;gap:16px}.steps li{border-top:1px solid #ffffff44;padding-top:14px}.steps b{display:block;font-size:19px}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(170px,20vw,250px);gap:12px}
+.gal button{border:0;padding:0;border-radius:8px;overflow:hidden;cursor:zoom-in;background:var(--tint)}
+.gal .big{grid-column:span 2;grid-row:span 2}.gal .wide{grid-column:span 2}
+dialog{border:0;padding:0;background:none;max-width:94vw;max-height:94vh}dialog::backdrop{background:#0a1224ee}
+dialog img{width:auto;height:auto;max-width:94vw;max-height:80vh;object-fit:contain;border-radius:8px}
+dialog div{display:flex;gap:10px;justify-content:center;padding-top:12px}
+.story{background:var(--tint)}.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}blockquote{margin:0;border-top:3px solid var(--deep);padding-top:16px;display:grid;gap:12px;align-content:start}blockquote footer{background:none;color:var(--soft);padding:0;font-weight:600}
+.team{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(24px,5vw,60px);margin-bottom:52px}.team>img{border-radius:8px;height:auto;aspect-ratio:419/569}.team>div{display:grid;gap:22px;align-content:space-between}.team p{font-size:20px}.team figure{margin:0;display:grid;gap:10px}.team figure img{height:auto;max-height:400px;object-position:top;border-radius:8px}
+.time{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.time figure{margin:0;display:grid;gap:12px;align-content:start}.time img{aspect-ratio:4/3;height:auto;border-radius:8px}
+.time b{font:700 32px/1 "Barlow Condensed",Arial,sans-serif;display:block;color:var(--red)}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:600;font-size:18px;padding:16px 36px 16px 0;position:relative;list-style:none}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";position:absolute;right:6px;top:10px;font-size:28px;line-height:1.2;color:var(--red)}
+details[open] summary::after{content:"\2212"}details>p,details>.in{padding:0 0 18px}
+.cols{columns:2;column-gap:40px}.cols li{break-inside:avoid}.mini li{padding:9px 0}.mini b{font:600 17px/1.4 Barlow,Arial,sans-serif}.mini b+b{font-size:17px}
+.laser .two{align-items:center}.laser .two>img{object-position:top;aspect-ratio:4/3;border-radius:8px}.ld{display:grid;gap:18px}
+.contact table{border-collapse:collapse;width:100%}.contact td{padding:9px 0;border-bottom:1px solid var(--line)}.contact td+td{text-align:right}.contact .now{font-weight:700;color:var(--red)}
+.addr{font-size:21px;font-weight:600;font-style:normal;line-height:1.4}
+footer{background:var(--deep);color:#fff;padding-block:44px}footer .w{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between}footer ul{list-style:none;padding:0;margin:8px 0 0}footer li a{display:inline-block;padding:8px 0}
+.bar{display:none}
+@media(max-width:1020px){#menu{display:inline-flex;background:#000;color:#fff;border:2px solid #fff;min-height:46px;padding:6px 16px}header .b.red{display:none}
+nav{display:none;position:absolute;left:0;right:0;top:100%;background:#000;padding:8px 20px 18px;flex-direction:column;gap:0;box-shadow:0 14px 20px #0006}nav.open{display:flex}nav a{font-size:20px;padding:13px 0;border-bottom:1px solid #ffffff30}}
+@media(max-width:760px){body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+.hero,.two{grid-template-columns:minmax(0,1fr)}.hero .pic{order:-1;min-height:0;height:34vh;max-height:300px}.hero>div:first-child{padding:28px 20px 34px;gap:16px}.hero .cta .b{flex:1 1 100%}
+.facts .w{grid-template-columns:repeat(2,minmax(0,1fr))}
+.stack{grid-template:200px/1fr 1fr}
+.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:43vw}
+.team,.time,.revs{grid-template-columns:minmax(0,1fr);gap:34px}.cols{columns:1}
+.bar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;inset:auto 0 0;z-index:10;background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.bar a{display:grid;justify-items:center;align-content:center;gap:3px;min-height:67px;font-size:15px;font-weight:600;text-decoration:none}.bar .m{background:var(--wa);color:#fff}}
+@media(max-width:400px){.r{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<symbol id="tel" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="msg" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol></svg>
+<div class="concept"><p>Ontwerpvoorstel voor Kapsalon Overloop. Dit is niet de officiële website.</p></div>
+<header><div class="w"><a class="logo" href="#top"><img src="images/logo.png" alt="Kapsalon Overloop"></a>
+<nav id="nav"><a href="#prijzen">Prijzen</a><a href="#fotos">Foto's</a><a href="#over">Over ons</a><a href="#laser">Laserontharing</a><a href="#vragen">Vragen</a><a href="#contact">Contact</a></nav>
+<a class="b red" href="#afspraak">Afspraak maken</a><button class="b" id="menu" aria-expanded="false" aria-controls="nav">Menu</button></div></header>
+<main id="top">
+<div class="hero"><div><h1>Herenkapper en barbier in Beverwijk</h1><p>Van strakke fade tot klassieke coupe, met baard en contouren netjes bijgewerkt. Voor heren en kinderen, met of zonder afspraak.</p>
+<div class="cta"><a class="b red" href="#afspraak">Afspraak maken</a><a class="b out" href="#prijzen">Bekijk prijzen</a></div><span class="state" id="state"><i></i><span>Ma t/m za 09:00-18:00</span></span></div>
+<div class="pic"><img src="images/salon.jpg" alt="Kapsalon Overloop in Winkelcentrum Wijkerbaan" fetchpriority="high"></div></div>
+<div class="pole" aria-hidden="true"></div>
+<div class="facts"><div class="w"><div><b>4,9 op Google</b><a href="https://www.google.com/maps/place/Kapsalon+Overloop/@52.4961506,4.6650178,17z/data=!4m8!3m7!1s0x47c5f1da39bc8b77:0x647beb9ccee9a7d4!8m2!3d52.4961506!4d4.6650178!9m1!1b1">Lees de 152 reviews</a></div><div><b>Sinds 2019</b>een vertrouwde zaak in Beverwijk</div><div><b>Gratis parkeren</b>bij Winkelcentrum Wijkerbaan</div><div><b>Ook zonder afspraak</b>ma t/m za van 9 tot 18 uur</div></div></div>
+
+<section id="prijzen"><div class="w"><div class="head"><h2>Prijzen</h2><p>Je betaalt in de salon, met pin of contant.</p></div><div class="two"><ul class="price" id="plist"></ul><div class="stack"><img src="images/knippen.jpg" alt="Kapper knipt een klant" loading="lazy"><img src="images/baard.jpg" alt="Baard wordt bijgewerkt" loading="lazy"></div></div></div></section>
+
+<section class="book" id="afspraak"><div class="w two"><div><div class="head"><h2>Maak je afspraak via WhatsApp</h2><p>Kies wat je wilt laten doen en wanneer het je uitkomt. Je bericht staat dan klaar in WhatsApp en je hoeft alleen nog op verzenden te drukken.</p></div>
+<ul class="steps"><li><b>Liever bellen?</b><a href="tel:+31626642731">06 26 64 27 31</a></li><li><b>Zonder afspraak</b>Loop gerust binnen. Op zaterdag en rond feestdagen is het druk, dan is een afspraak slimmer.</li><li><b>Kun je niet?</b>Annuleren is gratis tot 24 uur van tevoren. Daarna, of als je niet komt, rekent de salon een gewone knipbeurt.</li></ul></div>
+<form id="f" novalidate><label for="dienst">Behandeling<select id="dienst"></select></label><div class="r"><label for="dag">Dag<select id="dag"></select></label><label for="tijd">Tijd<select id="tijd"></select></label></div><label for="naam">Je naam<input id="naam" autocomplete="name"></label><p id="err" role="alert"></p><button class="b wa"><svg><use href="#msg"/></svg>Open in WhatsApp</button><small>Je afspraak staat vast zodra de salon je bericht bevestigt.</small></form></div></section>
+
+<section id="fotos"><div class="w"><div class="head"><h2>Foto's</h2><p>Tik op een foto om hem groot te bekijken. Meer werk zie je op <a href="https://www.instagram.com/kapsalon.overloop/">Instagram</a> en <a href="https://www.tiktok.com/@kapsalonoverloop">TikTok</a>.</p></div><div class="gal" id="gal"><button class="big"><img src="images/salon.jpg" alt="De salon aan de Wijkerbaan" loading="lazy"></button><button class=""><img src="images/knippen.jpg" alt="Knippen met schaar en kam" loading="lazy"></button><button class=""><img src="images/fade.jpg" alt="Fade met strakke contouren" loading="lazy"></button><button class=""><img src="images/hasan-okan.jpg" alt="Hasan en Okan in de salon" loading="lazy"></button><button class=""><img src="images/kam.jpg" alt="Knippen met schaar en kam" loading="lazy"></button><button class="wide"><img src="images/markt.jpg" alt="Hasan en Okan in hun eerste zaak" loading="lazy"></button><button class=""><img src="images/baard.jpg" alt="Baard bijwerken met de schaar" loading="lazy"></button><button class=""><img src="images/fohn.jpg" alt="Haar föhnen en stylen" loading="lazy"></button><button class="wide"><img src="images/gereedschap.jpg" alt="Tondeuses, scharen en verzorging" loading="lazy"></button><button class="wide"><img src="images/tekening.jpg" alt="Getekend portret van Hasan en Okan in de salon" loading="lazy"></button></div><p class="note" style="margin-top:14px">De foto's van het knippen en scheren zijn voorbeeldfoto's (Unsplash). Daar komen foto's van eigen werk.</p></div></section>
+
+<section id="reviews" style="padding-top:0"><div class="w"><div class="head"><h2>Wat klanten zeggen</h2></div><div class="revs"><blockquote><p>“Wat een geweldige kappers hier! Perfecte opscheer, lengte precies passend bij al mijn 600 kruinen. Top top top! Bekwaam, zeer vriendelijk, professioneel en een mooie zaak en ook nog eens een prima prijs!”</p><footer>Barry W.</footer></blockquote><blockquote><p>“De beste kapper in de wijde omgeving! Er hangt altijd een goed sfeertje in deze zaak, personeel is super relaxed en enorm vriendelijk. Ik kom hier graag, word er altijd goed geholpen en ga altijd tevreden de deur uit.”</p><footer>Jaimy</footer></blockquote><blockquote><p>“Kapper Overloop heeft een schone, nette en professionele uitstraling zowel de kappers als de zaak zelf. De kappers nemen de tijd voor je en zijn heel klantgericht en ervaren in hun werk.”</p><footer>Freek B.</footer></blockquote></div><p style="margin-top:22px"><a href="https://www.google.com/maps/place/Kapsalon+Overloop/@52.4961506,4.6650178,17z/data=!4m8!3m7!1s0x47c5f1da39bc8b77:0x647beb9ccee9a7d4!8m2!3d52.4961506!4d4.6650178!9m1!1b1">Bekijk alle 152 reviews op Google</a></p></div></section>
+
+<section class="story" id="over"><div class="w"><div class="head"><h2>De kapsalon van Hasan en Okan</h2></div><div class="team"><img src="images/hasan-okan.jpg" alt="Hasan en Okan in de salon" loading="lazy"><div><p>Kapsalon Overloop is van twee neven. Het begon als hobby in de weekenden en groeide uit tot een vaste zaak, met meer dan tien jaar ervaring in het vak.</p><figure><img src="images/krant.jpg" alt="Krantenartikel met de kop: Overloop is de droom van Hasan en Okan" loading="lazy"><figcaption>De opening haalde de krant: “Overloop is de droom van Hasan en Okan”.</figcaption></figure></div></div><div class="time">
+<figure><img src="images/markt.jpg" alt="De eerste zaak op de markt" loading="lazy"><figcaption><b>2019</b>De eerste eigen zaak opent op de markt in Beverwijk.</figcaption></figure>
+<figure><img src="images/salon.jpg" alt="De salon aan de Wijkerbaan" loading="lazy"><figcaption><b>2025</b>De salon verhuist naar Winkelcentrum Wijkerbaan.</figcaption></figure>
+<figure><img src="images/laser-muur.jpg" alt="De wand van Laserkliniek Nederland met certificaten" loading="lazy"><figcaption><b>2026</b>Laserontharing komt erbij, samen met Laserkliniek Nederland.</figcaption></figure></div></div></section>
+
+<section class="laser" id="laser"><div class="w"><div class="two"><div class="ld"><h2>Laserontharing in dezelfde zaak</h2><p>De behandelingen worden gedaan met zusterbedrijf Laserkliniek Nederland, met een diodelaser. Je wordt behandeld door iemand van hetzelfde geslacht. Je begint met een gratis en vrijblijvend intakegesprek van ongeveer 30 minuten.</p><p>Gemiddeld zijn 4 tot 8 behandelingen nodig. Blijvend resultaat is niet voor honderd procent te garanderen. Vermijd zon, zonnebank en sauna van 2 weken voor tot 2 weken na de behandeling.</p><div class="cta"><a class="b wa" id="intake" href="#"><svg><use href="#msg"/></svg>Gratis intake aanvragen</a></div></div><img src="images/laser-team.jpg" alt="Hasan en Okan met hun certificaten naast het laserapparaat" loading="lazy"></div>
+<div style="margin-top:34px"><details open><summary>Prijzen losse behandelingen</summary><div class="in"><ul class="price mini cols" id="l1"></ul></div></details><details><summary>Prijzen pakketten</summary><div class="in"><ul class="price mini cols" id="l2"></ul></div></details></div></div></section>
+
+<section class="story" id="vragen"><div class="w"><div class="head"><h2>Veelgestelde vragen</h2></div><div id="faq"></div></div></section>
+
+<section class="contact" id="contact"><div class="w two"><div class="ld"><h2>Contact en route</h2><address class="addr">Wijkerbaan 19<br>1945 SC Beverwijk</address><p>In Winkelcentrum Wijkerbaan. Je parkeert gratis en er is goed openbaar vervoer.</p><div class="cta"><a class="b red" href="https://maps.app.goo.gl/55poRJMZGQgbmq2e7"><svg><use href="#pin"/></svg>Plan je route</a><a class="b out" href="tel:+31626642731"><svg><use href="#tel"/></svg>06 26 64 27 31</a></div><div><h3>Openingstijden</h3><table id="uren"></table><p class="note" style="margin-top:8px">Op feestdagen kunnen de tijden anders zijn.</p></div></div><img class="round" src="images/wijkerbaan.jpg" alt="Winkelcentrum Wijkerbaan" loading="lazy"></div></section>
+</main>
+<div class="pole" aria-hidden="true"></div>
+<footer><div class="w"><div><h3>Kapsalon Overloop</h3><ul><li>Wijkerbaan 19, 1945 SC Beverwijk</li><li><a href="tel:+31626642731">06 26 64 27 31</a></li></ul></div><div><h3>Volg de salon</h3><ul><li><a href="https://www.instagram.com/kapsalon.overloop/">Instagram</a></li><li><a href="https://www.tiktok.com/@kapsalonoverloop">TikTok</a></li><li><a href="https://www.facebook.com/p/Kapsalon-Overloop-100069768634022/">Facebook</a></li></ul></div><div><h3>Laserkliniek Nederland</h3><ul><li><a href="https://www.instagram.com/laser_klinieknederland">Instagram</a></li><li><a href="https://tiktok.com/@laserklinieknederland">TikTok</a></li><li><a href="https://www.facebook.com/p/Laserkliniek-Nederland-61582676756703/">Facebook</a></li></ul></div></div></footer>
+<div class="bar"><a href="tel:+31626642731"><svg><use href="#tel"/></svg>Bellen</a><a class="m" href="#afspraak"><svg><use href="#msg"/></svg>Afspraak</a><a href="https://maps.app.goo.gl/55poRJMZGQgbmq2e7"><svg><use href="#pin"/></svg>Route</a></div>
+<dialog id="box" aria-label="Foto"><img alt=""><div><button class="b" data-d="-1">Vorige</button><button class="b red" data-d="0">Sluiten</button><button class="b" data-d="1">Volgende</button></div></dialog>
+<script>
+{
+const $=i=>document.getElementById(i),WA='https://wa.me/31626642731?text=';
+const P=[['Knippen & baard',40,'Haar en baard volledig verzorgd'],['Heren knippen',30,'Knippen en strakke styling naar keuze'],['Heren 55+',25,'Klassieke snit voor oudere heren'],['Kids t/m 12 jaar',25,'Een frisse look voor jonge heren'],['Baard & contouren',20,'Trimmen, modelleren en strakke contouren'],['Haarlijn update',15,'Alleen de contouren, voor een snelle opfrisbeurt'],['Haren wassen',5,'Voor of na het knippen, met warme hoofdmassage']];
+const L1=[['Volledig gezicht',149],['Baardlijnen',49],['Nek',49],['Wenkbrauwen',25],['Neusharen',25],['Oren',25],['Oksel',49],['Romp',79],['Bovenrug',49],['Onderrug',49],['Volledig bovenlichaam',149],['Bovenbenen',49],['Onderbenen',49],['Volledige benen',79]];
+const L2=[['1x full body',200],['1x full body en gezicht',210],['5x full body',699],['5x full body en gezicht',849],['12x full body',1400],['5x oksels',199],['5x volledige benen',319],['5x volledige romp',319],['5x volledige rug',319],['5x volledig bovenlichaam',479],['5x volledig gezicht',599]];
+const Q=[['Moet ik een afspraak maken?','Nee, je kunt ook binnenlopen. Op drukke dagen, zoals zaterdag of rond feestdagen, is er niet altijd direct plek. Dan is een afspraak aan te raden.'],['Hoe kan ik betalen?','Met pin of contant in de salon.'],['Kan ik gratis annuleren of verzetten?','Ja, tot 24 uur van tevoren. Annuleer je later of kom je niet, dan betaal je het tarief van een gewone knipbeurt.'],['Kan mijn kind alleen komen?','Vanaf ongeveer 12 jaar kan een kind zonder begeleiding geknipt worden. Bij jongere kinderen blijft een ouder of verzorger in de buurt. Het kindertarief geldt tot en met 12 jaar.'],['Mag ik een voorbeeldfoto meenemen?','Graag. Zo kun je samen met de kapper bespreken wat haalbaar is.'],['Mag er gel of wax in mijn haar zitten?','Je kunt gewoon komen. Het haar wordt dan eerst gewassen, voor de hygiëne en het resultaat.'],['Krijg ik advies voor thuis?','Ja, de kappers geven persoonlijk advies over producten en hoe je de coupe langer mooi houdt.'],['Wat als ik niet tevreden ben?','Neem zo snel mogelijk contact op, dan wordt er samen een oplossing gezocht.']];
+const eur=n=>'€ '+n.toLocaleString('nl-NL'),e=s=>s.replace('&','&amp;');
+$('plist').innerHTML=P.map(p=>`<li><b>${e(p[0])}</b><b>${eur(p[1])}</b><span>${p[2]}</span></li>`).join('');
+for(const[i,l]of[['l1',L1],['l2',L2]])$(i).innerHTML=l.map(p=>`<li><b>${p[0]}</b><b>${eur(p[1])}</b></li>`).join('');
+$('faq').innerHTML=Q.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+$('dienst').innerHTML=P.map(p=>`<option value="${e(p[0])}">${e(p[0])} (${eur(p[1])})</option>`).join('');
+$('intake').href=WA+encodeURIComponent('Goedendag, ik wil graag een gratis intakegesprek voor laserontharing plannen.');
+// Tijd in Beverwijk, ook als de bezoeker elders is
+const D=['Zondag','Maandag','Dinsdag','Woensdag','Donderdag','Vrijdag','Zaterdag'];
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Amsterdam'})),wd=now.getDay(),m=now.getHours()*60+now.getMinutes();
+// Feestdagen: dan geen "open" tonen, want de tijden kunnen afwijken
+const easter=y=>{const a=y%19,b=y/100|0,c=y%100,h=(19*a+b-(b>>2)-((b-((b+8)/25|0)+1)/3|0)+15)%30,l=(32+2*(b%4)+2*(c>>2)-h-c%4)%7,k=(a+11*h+22*l)/451|0,n=h+l-7*k+114;return new Date(y,(n/31|0)-1,n%31+1)};
+const holiday=d=>{const x=(d.getMonth()+1)+'-'+d.getDate(),g=Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate())-easter(d.getFullYear()))/864e5);return['1-1','4-27','12-25','12-26'].includes(x)||[0,1,39,49,50].includes(g)};
+const plus=n=>new Date(now.getFullYear(),now.getMonth(),now.getDate()+n),next=wd&&m<540?0:wd==6?2:1;
+const open=!holiday(now)&&wd&&m>=540&&m<1080;$('state').classList.toggle('on',!!open);
+$('state').lastElementChild.textContent=open?'Nu open, tot 18:00':holiday(now)||holiday(plus(next))?'Feestdag: bel even voor de openingstijden':'Nu gesloten, '+(wd&&m<540?'vandaag om 09:00 open':wd<6?'morgen om 09:00 open':'maandag om 09:00 open');
+$('uren').innerHTML=[1,2,3,4,5,6,0].map(d=>`<tr class="${d==wd?'now':''}"><td>${D[d]}</td><td>${d?'09:00-18:00':'Gesloten'}</td></tr>`).join('');
+const days=[];for(let i=0;days.length<14;i++){const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i);if(!d.getDay()||(!i&&m>=1050))continue;days.push([i,(i==0?'vandaag, ':i==1?'morgen, ':'')+d.toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'})])}
+$('dag').innerHTML=days.map(d=>`<option value="${d[1]}" data-i="${d[0]}">${d[1]}</option>`).join('');
+const times=()=>{const t=$('dag').selectedOptions[0].dataset.i=='0',o=[];for(let x=540;x<=1050;x+=30)if(!t||x>m)o.push(String(x/60|0).padStart(2,'0')+':'+String(x%60).padStart(2,'0'));$('tijd').innerHTML=o.map(x=>`<option>${x}</option>`).join('')};
+$('dag').onchange=times;times();
+$('f').onsubmit=v=>{v.preventDefault();const n=$('naam').value.trim();$('err').textContent=n?'':'Vul je naam in.';if(!n)return $('naam').focus();
+location.href=WA+encodeURIComponent(`Goedendag, ik wil graag een afspraak maken.\n\nBehandeling: ${$('dienst').value}\nDag: ${$('dag').value}\nTijd: ${$('tijd').value}\nNaam: ${n}`)};
+const nav=$('nav'),mb=$('menu'),set=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Sluiten':'Menu'};
+mb.onclick=()=>set(!nav.classList.contains('open'));nav.onclick=x=>x.target.closest('a')&&set(false);
+const box=$('box'),big=box.querySelector('img'),G=[...document.querySelectorAll('#gal img')];let c=0;
+const show=i=>{c=(i+G.length)%G.length;big.src=G[c].src;big.alt=G[c].alt};
+G.forEach((g,i)=>g.parentNode.onclick=()=>{show(i);box.showModal()});
+box.onclick=x=>{const d=x.target.dataset.d;if(x.target==box||d==='0')box.close();else if(d)show(c+ +d)};
+box.onkeydown=x=>{if(x.key=='ArrowLeft')show(c-1);if(x.key=='ArrowRight')show(c+1)};
+}
+</script>
+</body></html>
